@@ -6,7 +6,7 @@
 
 Приложение MicroRivnexo для игроков на Windows x64.
 
-**[Скачать для Windows x64](https://vrchatadmintools.ru/download)** · [Что нового в 2.3.3](https://github.com/Rosecod337/VRChatAdminTools/releases/tag/v2.3.3) · [Проверка VirusTotal](https://www.virustotal.com/gui/file/fade796b7950f8f8725b321fae90df66bade90d7ece8a5bc2de7faaab70c957c)
+**[Скачать для Windows x64](https://vrchatadmintools.ru/download)** · [Что нового в 2.3.4](https://github.com/Rosecod337/VRChatAdminTools/releases/tag/v2.3.4) · [Проверка VirusTotal](https://www.virustotal.com/gui/file/5b7bbc1fbdada3f94c8dc71d3239ad43dffb08ed622793cd6813f328d07f9fbe/detection)
  
 [Discord](https://discord.gg/Cg2CqMcnY3) · [Telegram](https://t.me/VRChatMultitool)
 
@@ -19,6 +19,6 @@
 
 ## Установка
 
-1. Скачайте файл **[VRChat-Multitool-Setup-2.3.3.exe](https://github.com/Rosecod337/VRChatAdminTools/releases/download/v2.3.3/VRChat-Multitool-Setup-2.3.3.exe)**. Установщик без цифровой подписи. Контрольная сумма SHA-256 опубликована [на странице версии 2.3.3](https://github.com/Rosecod337/VRChatAdminTools/releases/tag/v2.3.3).
+1. Скачайте файл **[VRChat-Multitool-Setup-2.3.4.exe](https://github.com/Rosecod337/VRChatAdminTools/releases/download/v2.3.4/VRChat-Multitool-Setup-2.3.4.exe)**. Установщик без цифровой подписи.
 
 [Все выпуски](https://github.com/Rosecod337/VRChatAdminTools/releases)
